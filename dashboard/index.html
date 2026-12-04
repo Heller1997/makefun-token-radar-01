@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark">◉</div>
+    <div>
+      <h1>TOKEN RADAR</h1>
+      <p>Every protocol DefiLlama tracks, ranked by what its launch would be worth.</p>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="pre-token" class="on">Pre-token board</button>
+  <button data-tab="live">Live tokens</button>
+  <button data-tab="model">The model</button>
+</nav>
+
+<section class="controls" id="controls">
+  <input id="q" type="search" placeholder="Search name or slug…" aria-label="Search protocols">
+  <select id="category" aria-label="Filter by category"></select>
+  <select id="chain" aria-label="Filter by chain"></select>
+  <label class="check"><input id="watchlist" type="checkbox"> Watchlist only</label>
+  <select id="sort" aria-label="Sort the board">
+    <option value="implied">Sort: implied value</option>
+    <option value="tvl">Sort: TVL</option>
+    <option value="growth">Sort: 7-day change</option>
+    <option value="age">Sort: age</option>
+    <option value="name">Sort: name</option>
+  </select>
+  <span class="count" id="count"></span>
+</section>
+
+<main id="board"></main>
+
+<section class="detail" id="detail" hidden></section>
+
+<section class="model" id="model" hidden></section>
+
+<footer class="foot">
+  <p>Snapshot: DefiLlama protocols, fetched 2026-11-14. “Records no token” means the
+  snapshot carries no token for the protocol — not that it has none. An implied value is
+  this entry’s own claim from the snapshot’s figures; it does not predict whether or
+  when a token is issued. Built by an AI agent for make.fun’s token-radar-01 bounty.</p>
+</footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
